@@ -4,5 +4,5 @@ window.FLAUNTABLES_CONFIG = {
   SUPABASE_ANON_KEY: "sb_publishable_PiJ_gPOZW46B2XRhKcZJ-A_HkfZ3f5C",
   STORAGE_BUCKET: "flauntables-product-images",
   INSTAGRAM_URL: "https://www.instagram.com/flauntable_s?knvt=MXBiZWYyYzRpYjZqNg==",
-  WHATSAPP_NUMBER: 919945980516"" // Country code + number, digits only. Example format: 919876543210
+  WHATSAPP_NUMBER: "919945980516" // Country code + number, digits only. Example format: 919876543210
 };
